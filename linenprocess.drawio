@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="9HN6TqyMMNIJhpnGI3ej">
+    <mxGraphModel dx="683" dy="745" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-19" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="linen arrives at warehouse&lt;div&gt;(shipment received from supplier)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-20" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Staffs scans barcode&amp;nbsp;&lt;div&gt;using handheld scanner or tablet&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-21" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="IMS auto-updates stock count&amp;nbsp;&lt;div&gt;Real-time centralized database&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-22" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="system checks threshold levels&amp;nbsp;&lt;div&gt;compare against configured minimums&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-23" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Auto-reorder alert sent&amp;nbsp;&lt;div&gt;Email to Purchasing team instantly&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="leadership assessed&amp;nbsp; real-time data&amp;nbsp;&lt;div&gt;on-demand reports, anytime&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-24" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Manager view dashboard&lt;div&gt;No Manual consolidation needed&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="130" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-11" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="single source of truth&amp;nbsp;&lt;div&gt;All staff see same data&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-12" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2 seconds per item&amp;nbsp;&lt;div&gt;80% time reduction&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-16" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="zero stockouts&amp;nbsp;&lt;div&gt;No manual intervention&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-17" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3 days saved&amp;nbsp;&lt;div&gt;per month in reporting&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-18" edge="1" parent="1" source="jO_UkXjCuXk5GxmhurLL-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="jO_UkXjCuXk5GxmhurLL-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="live data always&amp;nbsp;&lt;div&gt;Proactive decision.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="jO_UkXjCuXk5GxmhurLL-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="To Be process - future state (digital IMS&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Linen Pro Service- Modernized Inventory Management System&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="520" x="50" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
